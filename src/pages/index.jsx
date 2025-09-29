@@ -42,7 +42,7 @@ export default function Home() {
     "Snow Child Studio - Custom Web Development & Digital Platforms";
   const pageDescription =
     "Snow Child Studio builds innovative digital platforms and custom web solutions for media, technology, and enterprise clients. Transform your ideas into powerful digital experiences with expert development.";
-  const ogImage = `${siteUrl}/logo.ico`; // Make sure to create this image (1200x630px recommended)
+  const ogImage = `${siteUrl}/logo.png`; // Make sure to create this image (1200x630px recommended)
 
   return (
     <>
@@ -62,9 +62,9 @@ export default function Home() {
         <link rel="canonical" href={siteUrl} />
         {/* Favicon */}
         <link rel="icon" href="/images/studiologo.png" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/logo.ico" />{" "}
+        <link rel="apple-touch-icon" sizes="180x180" href="/logo.png" />{" "}
         {/* Recommended size for apple touch icon */}
-        <link rel="mask-icon" href="/logo.ico" color="#000000" />{" "}
+        <link rel="mask-icon" href="/logo.png" color="#000000" />{" "}
         {/* For Safari pinned tabs */}
         {/* Open Graph / Facebook - ENHANCED */}
         <meta property="og:type" content="website" />
