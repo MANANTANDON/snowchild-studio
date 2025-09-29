@@ -42,7 +42,7 @@ export default function Home() {
     "Snow Child Studio - Custom Web Development & Digital Platforms";
   const pageDescription =
     "Snow Child Studio builds innovative digital platforms and custom web solutions for media, technology, and enterprise clients. Transform your ideas into powerful digital experiences with expert development.";
-  const ogImage = `${siteUrl}/images/og-image.jpg`; // Make sure to create this image (1200x630px recommended)
+  const ogImage = `${siteUrl}/logo.ico`; // Make sure to create this image (1200x630px recommended)
 
   return (
     <>
@@ -56,23 +56,15 @@ export default function Home() {
           name="keywords"
           content="web development, custom web solutions, digital platforms, enterprise web development, media platforms, technology solutions, web design agency, custom development, digital transformation, Next.js development, React development, headless CMS, API integration, custom software"
         />
-        <meta name="author" content="Snow Child Studio" />
+        <meta name="author" content="Snowchild Studio" />
         <meta name="robots" content="index, follow" />
         <meta name="language" content="English" />
         <link rel="canonical" href={siteUrl} />
         {/* Favicon */}
         <link rel="icon" href="/images/studiologo.png" />
-        <link
-          rel="apple-touch-icon"
-          sizes="180x180"
-          href="/images/studiologo-180.png"
-        />{" "}
+        <link rel="apple-touch-icon" sizes="180x180" href="/logo.ico" />{" "}
         {/* Recommended size for apple touch icon */}
-        <link
-          rel="mask-icon"
-          href="/images/studiologo.svg"
-          color="#000000"
-        />{" "}
+        <link rel="mask-icon" href="/logo.ico" color="#000000" />{" "}
         {/* For Safari pinned tabs */}
         {/* Open Graph / Facebook - ENHANCED */}
         <meta property="og:type" content="website" />
@@ -118,7 +110,7 @@ export default function Home() {
                 url: siteUrl,
                 logo: `${siteUrl}/images/studiologo.png`,
                 description: pageDescription,
-                foundingDate: "2024",
+                foundingDate: "2025",
                 // ... (rest of Organization schema remains the same)
               },
               // Website Schema (New)
