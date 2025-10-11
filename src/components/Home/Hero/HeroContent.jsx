@@ -102,6 +102,7 @@ export const HeroContent = ({ scrollToForm }) => {
           fontSize: { xs: "18px", sm: "26px", md: "26px" },
           color: "#444444",
           my: 4,
+          zIndex: 10,
         }}
         className="sf-body"
       >

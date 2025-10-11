@@ -84,7 +84,7 @@ export const Footer = () => {
           <Typography
             className="sf-pro-display-regular"
             component={"a"}
-            href="/"
+            href="/privacy-policy"
             sx={{ color: "#666666", fontSize: "14px", ml: 0.5 }}
           >
             Privacy Policy

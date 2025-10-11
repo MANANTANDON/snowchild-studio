@@ -1,7 +1,7 @@
 export const PROJECTS = [
   {
     name: "Bri Nandi",
-    link: "https://bri-nandi.vercel.app/",
+    link: "https://brinandi.com/",
     img: "/images/projects/nandi.png",
     short_name: "BNAI",
     description:
@@ -9,7 +9,7 @@ export const PROJECTS = [
   },
   {
     name: "CSR Voice",
-    link: "https://csr-voice.vercel.app/",
+    link: "https://csrvoice.com/",
     img: "/images/projects/csr.png",
     short_name: "CSR",
     description:

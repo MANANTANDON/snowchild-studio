@@ -55,7 +55,9 @@ export const Header = ({ scrollToForm }) => {
         mx: { xs: 0, sm: 0 },
         borderBottom: showBorder ? "1px solid #EDEDED" : "none",
         transition: "border-bottom 0.3s ease",
-        bgcolor: "#fafafa",
+        bgcolor: "rgba(250, 250, 250, 0.8)",
+        backdropFilter: "blur(7px)",
+        WebkitBackdropFilter: "blur(7px)",
       }}
     >
       <Box sx={{ display: "flex", gap: 1 }} component={"a"} href="/">

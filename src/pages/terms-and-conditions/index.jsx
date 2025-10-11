@@ -15,16 +15,14 @@ import { Layout } from "@/components/Layout/Layout";
 const TermsAndConditions = () => {
   return (
     <Layout>
-      <Container maxWidth="md">
+      <Container maxWidth="md" sx={{ mb: 5 }}>
         {/* Header */}
         <Card
           elevation={0}
           sx={{
             mb: 4,
-            borderRadius: "24px",
-            background: "rgba(255, 255, 255, 0.95)",
-            backdropFilter: "blur(20px)",
-            boxShadow: "0 20px 40px rgba(0, 0, 0, 0.1)",
+            borderRadius: "12px",
+            boxShadow: "none",
           }}
         >
           <CardContent sx={{ p: 2, textAlign: "center" }}>
@@ -51,11 +49,10 @@ const TermsAndConditions = () => {
         <Paper
           elevation={0}
           sx={{
-            borderRadius: "20px",
-            background: "rgba(255, 255, 255, 0.95)",
-            backdropFilter: "blur(20px)",
-            boxShadow: "0 20px 40px rgba(0, 0, 0, 0.1)",
+            borderRadius: "12px",
+            background: "#FFFFFF",
             p: 4,
+            boxShadow: "none",
           }}
         >
           <Typography
@@ -197,21 +194,19 @@ const TermsAndConditions = () => {
               className="sf-pro-display-regular"
               sx={{ color: "#555" }}
             >
-              Visit <strong>snowchildstudio.com</strong> and use our "Talk to
-              Us" section
+              Visit{" "}
+              <strong>
+                <a href="/">snowchildstudio.com</a>
+              </strong>{" "}
+              or email us at{" "}
+              <strong>
+                <a href="mailto:studiosnowchild@gmail.com">
+                  studiosnowchild@gmail.com
+                </a>
+              </strong>
             </Typography>
           </Box>
         </Paper>
-
-        {/* Footer */}
-        <Box sx={{ mt: 4, textAlign: "center" }}>
-          <Typography
-            className="sf-pro-display-regular"
-            sx={{ color: "rgba(255, 255, 255, 0.8)", fontSize: "0.9rem" }}
-          >
-            © 2025 Snowchild Studio. All rights reserved.
-          </Typography>
-        </Box>
       </Container>
     </Layout>
   );
