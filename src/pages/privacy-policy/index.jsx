@@ -17,9 +17,9 @@ const PrivacyPolicy = () => {
   // SEO Configuration
   const siteUrl = "https://snowchildstudio.com";
   const pageUrl = `${siteUrl}/privacy-policy`;
-  const pageTitle = "Privacy Policy - Snow Child Studio";
+  const pageTitle = "Privacy Policy - Snowchild Studio";
   const pageDescription =
-    "Learn how Snow Child Studio collects, uses, and protects your personal information. Read our privacy policy for web development services and data protection practices.";
+    "Learn how Snowchild Studio collects, uses, and protects your personal information. Read our privacy policy for web development services and data protection practices.";
   const ogImage = `${siteUrl}/logo.png`;
 
   // Structured Data
@@ -76,9 +76,9 @@ const PrivacyPolicy = () => {
         />
         <meta
           name="keywords"
-          content="privacy policy, data protection, Snow Child Studio privacy, personal information, data security, GDPR, privacy practices"
+          content="privacy policy, data protection, Snowchild Studio privacy, personal information, data security, GDPR, privacy practices"
         />
-        <meta name="author" content="Snow Child Studio" />
+        <meta name="author" content="Snowchild Studio" />
         <meta name="robots" content="index, follow" />
         <meta name="language" content="English" />
         <link rel="canonical" href={pageUrl} />
@@ -93,7 +93,7 @@ const PrivacyPolicy = () => {
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content={pageUrl} />
-        <meta property="og:site_name" content="Snow Child Studio" />
+        <meta property="og:site_name" content="Snowchild Studio" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:image" content={ogImage} />
@@ -103,7 +103,7 @@ const PrivacyPolicy = () => {
         <meta property="og:image:height" content="630" />
         <meta
           property="og:image:alt"
-          content="Snow Child Studio Privacy Policy"
+          content="Snowchild Studio Privacy Policy"
         />
         <meta property="og:locale" content="en_US" />
 
@@ -115,7 +115,7 @@ const PrivacyPolicy = () => {
         <meta name="twitter:image" content={ogImage} />
         <meta
           name="twitter:image:alt"
-          content="Snow Child Studio Privacy Policy"
+          content="Snowchild Studio Privacy Policy"
         />
 
         {/* Additional Meta Tags */}

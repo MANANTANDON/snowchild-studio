@@ -39,9 +39,9 @@ export default function Home() {
   // SEO Configuration
   const siteUrl = "https://snowchildstudio.com";
   const pageTitle =
-    "Snow Child Studio - Custom Web Development & Digital Solutions";
+    "Snowchild Studio - Custom Web Development & Digital Solutions";
   const pageDescription =
-    "Transform your vision into powerful digital experiences. Snow Child Studio delivers custom web development, innovative platforms, and enterprise solutions for modern businesses.";
+    "Transform your vision into powerful digital experiences. Snowchild Studio delivers custom web development, innovative platforms, and enterprise solutions for modern businesses.";
   const ogImage = `${siteUrl}/logo.png`;
 
   // Structured Data
@@ -49,7 +49,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${siteUrl}/#organization`,
-    name: "Snow Child Studio",
+    name: "Snowchild Studio",
     url: siteUrl,
     logo: {
       "@type": "ImageObject",
@@ -72,7 +72,7 @@ export default function Home() {
     "@type": "WebSite",
     "@id": `${siteUrl}/#website`,
     url: siteUrl,
-    name: "Snow Child Studio",
+    name: "Snowchild Studio",
     description: pageDescription,
     publisher: {
       "@id": `${siteUrl}/#organization`,
@@ -121,7 +121,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "@id": `${siteUrl}/#service`,
-    name: "Snow Child Studio",
+    name: "Snowchild Studio",
     url: siteUrl,
     description: pageDescription,
     serviceType: [
@@ -153,7 +153,7 @@ export default function Home() {
           name="keywords"
           content="custom web development, digital platforms, enterprise solutions, web design agency, Next.js development, React development, custom software, web applications, digital transformation, headless CMS, API integration, modern web solutions"
         />
-        <meta name="author" content="Snow Child Studio" />
+        <meta name="author" content="Snowchild Studio" />
         <meta
           name="robots"
           content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
@@ -172,7 +172,7 @@ export default function Home() {
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content={siteUrl} />
-        <meta property="og:site_name" content="Snow Child Studio" />
+        <meta property="og:site_name" content="Snowchild Studio" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:image" content={ogImage} />
@@ -182,7 +182,7 @@ export default function Home() {
         <meta property="og:image:height" content="630" />
         <meta
           property="og:image:alt"
-          content="Snow Child Studio - Custom Web Development"
+          content="Snowchild Studio - Custom Web Development"
         />
         <meta property="og:locale" content="en_US" />
 
@@ -194,7 +194,7 @@ export default function Home() {
         <meta name="twitter:image" content={ogImage} />
         <meta
           name="twitter:image:alt"
-          content="Snow Child Studio - Custom Web Development"
+          content="Snowchild Studio - Custom Web Development"
         />
 
         {/* Additional Meta Tags */}
@@ -206,7 +206,7 @@ export default function Home() {
           name="apple-mobile-web-app-status-bar-style"
           content="black-translucent"
         />
-        <meta name="apple-mobile-web-app-title" content="Snow Child Studio" />
+        <meta name="apple-mobile-web-app-title" content="Snowchild Studio" />
 
         {/* Geo Tags (if applicable) */}
         <meta name="geo.region" content="US" />

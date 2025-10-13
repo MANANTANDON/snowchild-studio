@@ -8,9 +8,9 @@ export default function Index() {
   const siteUrl = "https://snowchildstudio.com";
   const pageUrl = `${siteUrl}/projects`;
   const pageTitle =
-    "Our Projects - Snow Child Studio | Custom Web Development Portfolio";
+    "Our Projects - Snowchild Studio | Custom Web Development Portfolio";
   const pageDescription =
-    "Explore our portfolio of custom web development projects and digital platforms. See how Snow Child Studio transforms ideas into powerful digital experiences for clients worldwide.";
+    "Explore our portfolio of custom web development projects and digital platforms. See how Snowchild Studio transforms ideas into powerful digital experiences for clients worldwide.";
   const ogImage = `${siteUrl}/logo.png`;
 
   // Structured Data
@@ -65,9 +65,9 @@ export default function Index() {
         />
         <meta
           name="keywords"
-          content="web development portfolio, custom web projects, digital platform examples, web design portfolio, development case studies, web application examples, enterprise solutions portfolio, Snow Child Studio work"
+          content="web development portfolio, custom web projects, digital platform examples, web design portfolio, development case studies, web application examples, enterprise solutions portfolio, Snowchild Studio work"
         />
-        <meta name="author" content="Snow Child Studio" />
+        <meta name="author" content="Snowchild Studio" />
         <meta
           name="robots"
           content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
@@ -85,7 +85,7 @@ export default function Index() {
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content={pageUrl} />
-        <meta property="og:site_name" content="Snow Child Studio" />
+        <meta property="og:site_name" content="Snowchild Studio" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:image" content={ogImage} />
@@ -95,7 +95,7 @@ export default function Index() {
         <meta property="og:image:height" content="630" />
         <meta
           property="og:image:alt"
-          content="Snow Child Studio Projects Portfolio"
+          content="Snowchild Studio Projects Portfolio"
         />
         <meta property="og:locale" content="en_US" />
 
@@ -107,7 +107,7 @@ export default function Index() {
         <meta name="twitter:image" content={ogImage} />
         <meta
           name="twitter:image:alt"
-          content="Snow Child Studio Projects Portfolio"
+          content="Snowchild Studio Projects Portfolio"
         />
 
         {/* Additional Meta Tags */}

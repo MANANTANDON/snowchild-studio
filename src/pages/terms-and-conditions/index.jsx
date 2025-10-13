@@ -17,9 +17,9 @@ const TermsAndConditions = () => {
   // SEO Configuration
   const siteUrl = "https://snowchildstudio.com";
   const pageUrl = `${siteUrl}/terms-and-conditions`;
-  const pageTitle = "Terms & Conditions - Snow Child Studio";
+  const pageTitle = "Terms & Conditions - Snowchild Studio";
   const pageDescription =
-    "Read Snow Child Studio's terms and conditions for our web development services. Learn about our policies, ownership rights, and service agreements.";
+    "Read Snowchild Studio's terms and conditions for our web development services. Learn about our policies, ownership rights, and service agreements.";
   const ogImage = `${siteUrl}/logo.png`;
 
   // Structured Data
@@ -76,9 +76,9 @@ const TermsAndConditions = () => {
         />
         <meta
           name="keywords"
-          content="terms and conditions, terms of service, Snow Child Studio policies, web development terms, service agreement, legal terms"
+          content="terms and conditions, terms of service, Snowchild Studio policies, web development terms, service agreement, legal terms"
         />
-        <meta name="author" content="Snow Child Studio" />
+        <meta name="author" content="Snowchild Studio" />
         <meta name="robots" content="index, follow" />
         <meta name="language" content="English" />
         <link rel="canonical" href={pageUrl} />
@@ -93,7 +93,7 @@ const TermsAndConditions = () => {
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content={pageUrl} />
-        <meta property="og:site_name" content="Snow Child Studio" />
+        <meta property="og:site_name" content="Snowchild Studio" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:image" content={ogImage} />
@@ -103,7 +103,7 @@ const TermsAndConditions = () => {
         <meta property="og:image:height" content="630" />
         <meta
           property="og:image:alt"
-          content="Snow Child Studio Terms & Conditions"
+          content="Snowchild Studio Terms & Conditions"
         />
         <meta property="og:locale" content="en_US" />
 
@@ -115,7 +115,7 @@ const TermsAndConditions = () => {
         <meta name="twitter:image" content={ogImage} />
         <meta
           name="twitter:image:alt"
-          content="Snow Child Studio Terms & Conditions"
+          content="Snowchild Studio Terms & Conditions"
         />
 
         {/* Additional Meta Tags */}
