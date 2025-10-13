@@ -37,98 +37,215 @@ export default function Home() {
   };
 
   // SEO Configuration
-  const siteUrl = "https://www.snowchildstudio.com";
+  const siteUrl = "https://snowchildstudio.com";
   const pageTitle =
-    "Snow Child Studio - Custom Web Development & Digital Platforms";
+    "Snow Child Studio - Custom Web Development & Digital Solutions";
   const pageDescription =
-    "Snow Child Studio builds innovative digital platforms and custom web solutions for media, technology, and enterprise clients. Transform your ideas into powerful digital experiences with expert development.";
-  const ogImage = `${siteUrl}/logo.png`; // Make sure to create this image (1200x630px recommended)
+    "Transform your vision into powerful digital experiences. Snow Child Studio delivers custom web development, innovative platforms, and enterprise solutions for modern businesses.";
+  const ogImage = `${siteUrl}/logo.png`;
+
+  // Structured Data
+  const organizationSchema = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": `${siteUrl}/#organization`,
+    name: "Snow Child Studio",
+    url: siteUrl,
+    logo: {
+      "@type": "ImageObject",
+      url: `${siteUrl}/logo.png`,
+      width: "512",
+      height: "512",
+    },
+    description: pageDescription,
+    foundingDate: "2024",
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "Customer Service",
+      availableLanguage: ["English"],
+    },
+    sameAs: [],
+  };
+
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${siteUrl}/#website`,
+    url: siteUrl,
+    name: "Snow Child Studio",
+    description: pageDescription,
+    publisher: {
+      "@id": `${siteUrl}/#organization`,
+    },
+  };
+
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${siteUrl}/#webpage`,
+    url: siteUrl,
+    name: pageTitle,
+    description: pageDescription,
+    isPartOf: {
+      "@id": `${siteUrl}/#website`,
+    },
+    about: {
+      "@id": `${siteUrl}/#organization`,
+    },
+    primaryImageOfPage: {
+      "@type": "ImageObject",
+      url: ogImage,
+    },
+  };
+
+  const breadcrumbSchema = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: siteUrl,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Projects",
+        item: `${siteUrl}/projects`,
+      },
+    ],
+  };
+
+  const professionalServiceSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": `${siteUrl}/#service`,
+    name: "Snow Child Studio",
+    url: siteUrl,
+    description: pageDescription,
+    serviceType: [
+      "Web Development",
+      "Digital Platforms",
+      "Custom Software Development",
+    ],
+    areaServed: {
+      "@type": "Place",
+      name: "Worldwide",
+    },
+    provider: {
+      "@id": `${siteUrl}/#organization`,
+    },
+  };
 
   return (
     <>
       <Head>
-        {/* Primary Meta Tags - No change needed here for enhancement */}
+        {/* Primary Meta Tags */}
         <title>{pageTitle}</title>
         <meta name="title" content={pageTitle} />
         <meta name="description" content={pageDescription} />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1, maximum-scale=5"
+        />
         <meta
           name="keywords"
-          content="web development, custom web solutions, digital platforms, enterprise web development, media platforms, technology solutions, web design agency, custom development, digital transformation, Next.js development, React development, headless CMS, API integration, custom software"
+          content="custom web development, digital platforms, enterprise solutions, web design agency, Next.js development, React development, custom software, web applications, digital transformation, headless CMS, API integration, modern web solutions"
         />
-        <meta name="author" content="Snowchild Studio" />
-        <meta name="robots" content="index, follow" />
+        <meta name="author" content="Snow Child Studio" />
+        <meta
+          name="robots"
+          content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        />
         <meta name="language" content="English" />
+        <meta name="revisit-after" content="7 days" />
         <link rel="canonical" href={siteUrl} />
+
         {/* Favicon */}
-        <link rel="icon" href="/images/studiologo.png" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/logo.png" />{" "}
-        {/* Recommended size for apple touch icon */}
-        <link rel="mask-icon" href="/logo.png" color="#000000" />{" "}
-        {/* For Safari pinned tabs */}
-        {/* Open Graph / Facebook - ENHANCED */}
+        <link rel="icon" type="image/x-icon" href="/logo.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="/logo.png" />
+        <link rel="mask-icon" href="/logo.png" color="#000000" />
+
+        {/* Open Graph / Facebook */}
         <meta property="og:type" content="website" />
         <meta property="og:url" content={siteUrl} />
+        <meta property="og:site_name" content="Snow Child Studio" />
         <meta property="og:title" content={pageTitle} />
         <meta property="og:description" content={pageDescription} />
         <meta property="og:image" content={ogImage} />
-        <meta
-          property="og:image:alt"
-          content="Snowchild Studio logo and tagline"
-        />{" "}
-        {/* IMPORTANT: Alt text for social images */}
+        <meta property="og:image:secure_url" content={ogImage} />
+        <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
-        <meta property="og:site_name" content="Snowchild Studio" />
+        <meta
+          property="og:image:alt"
+          content="Snow Child Studio - Custom Web Development"
+        />
         <meta property="og:locale" content="en_US" />
-        {/* Twitter - ENHANCED */}
+
+        {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:url" content={siteUrl} />
         <meta name="twitter:title" content={pageTitle} />
         <meta name="twitter:description" content={pageDescription} />
         <meta name="twitter:image" content={ogImage} />
-        <meta name="twitter:site" content="@snowchildstudio" />{" "}
-        {/* The Twitter account for the website */}
-        <meta name="twitter:creator" content="@snowchildstudio" />
-        {/* Additional SEO Tags - ENHANCED */}
+        <meta
+          name="twitter:image:alt"
+          content="Snow Child Studio - Custom Web Development"
+        />
+
+        {/* Additional Meta Tags */}
         <meta name="theme-color" content="#000000" />
         <meta name="format-detection" content="telephone=no" />
-        <meta name="rating" content="General" />{" "}
-        {/* Indicates content is suitable for all ages */}
-        <meta name="revised" content="29/09/2025" />{" "}
-        {/* Date of last revision (can be dynamic) */}
-        {/* Structured Data - JSON-LD - ADDED 'Website' and 'Organization' is updated */}
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta
+          name="apple-mobile-web-app-status-bar-style"
+          content="black-translucent"
+        />
+        <meta name="apple-mobile-web-app-title" content="Snow Child Studio" />
+
+        {/* Geo Tags (if applicable) */}
+        <meta name="geo.region" content="US" />
+        <meta name="geo.placename" content="United States" />
+
+        {/* Structured Data - JSON-LD */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify([
-              // Organization Schema (Updated)
-              {
-                "@context": "https://schema.org",
-                "@type": "Organization",
-                name: "Snow Child Studio",
-                url: siteUrl,
-                logo: `${siteUrl}/images/studiologo.png`,
-                description: pageDescription,
-                foundingDate: "2025",
-                // ... (rest of Organization schema remains the same)
-              },
-              // Website Schema (New)
-              {
-                "@context": "https://schema.org",
-                "@type": "WebSite",
-                name: "Snow Child Studio",
-                url: siteUrl,
-                potentialAction: {
-                  "@type": "SearchAction",
-                  target: `${siteUrl}/search?q={search_term_string}`,
-                  "query-input": "required name=search_term_string",
-                },
-              },
-            ]),
+            __html: JSON.stringify(organizationSchema),
           }}
         />
-        {/* Preconnect to external domains for performance - No change needed here for enhancement */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteSchema),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(webPageSchema),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(breadcrumbSchema),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(professionalServiceSchema),
+          }}
+        />
+
+        {/* Preconnect for Performance */}
+        <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link
           rel="preconnect"
