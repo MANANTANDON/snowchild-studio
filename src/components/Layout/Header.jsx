@@ -62,7 +62,7 @@ export const Header = ({ scrollToForm }) => {
     >
       <Box sx={{ display: "flex", gap: 1 }} component={"a"} href="/">
         <Image
-          src="/images/studiologo.png"
+          src="/images/macos_logo.png"
           height={32}
           width={32}
           alt="Snowchild Studio Logo"

@@ -40,7 +40,7 @@ export const Footer = () => {
             }}
           >
             <Image
-              src={"/images/studiologo.png"}
+              src={"/images/macos_logo.png"}
               height={isMobile ? 50 : 100}
               width={isMobile ? 50 : 100}
               layout="intrinsic"
@@ -53,16 +53,16 @@ export const Footer = () => {
               Snowchild Studio
             </Typography>
           </Box>
-          <Box>
-            <IconButton>
+          <Box sx={{ display: "flex", alignItems: "center", gap: 2 }}>
+            <a href="https://www.youtube.com/@snowchildstudio" target="_blank">
               <YouTube />
-            </IconButton>
-            <IconButton>
+            </a>
+            <a href="https://www.instagram.com/snowchild_studio/">
               <Instagram />
-            </IconButton>
-            <IconButton>
+            </a>
+            <a href="https://x.com/snowchildstudio">
               <X />
-            </IconButton>
+            </a>
           </Box>
         </Box>
         <Box
