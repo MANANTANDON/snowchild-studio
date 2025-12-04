@@ -1,5 +1,5 @@
 import { Instagram, X, YouTube } from "@mui/icons-material";
-import { Box, IconButton, Typography, useMediaQuery } from "@mui/material";
+import { Box, Typography, useMediaQuery } from "@mui/material";
 import Image from "next/image";
 import React from "react";
 
